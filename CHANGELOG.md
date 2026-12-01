@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-01 – Exchange: no online values; showroom inspection by our exchange partner
+- Approved by: Venu (1 Dec 2026)
+- Backup branch before change: `backup-2026-12-01-before-exchange-page`
+- Exchange page (EN + Odia): indicative ₹ value calculator and "price you paid" box removed. New title "Exchange Your Old Tractor for a New John Deere"; panel "Value fixed only after inspection" (no exchange prices online; send details on WhatsApp, visit the Berhampur showroom with the tractor; ask which brands we take). Steps: send details → visit with tractor → inspection and valuation by our exchange partner → value goes towards the new John Deere. WhatsApp message no longer carries price paid or a website estimate.
+- Site-wide (64 pages + llms.txt, llms-full.txt): footer now "Prices and EMI on this site are indicative"; "Check exchange value", "indicative value in one minute", "any brand" and "free inspection at your village" replaced with the showroom-inspection wording (home, EMI page and FAQ schema, About, farmer resources, blog links).
+
 ## 2026-12-01 – Subsidy slabs by PTO HP; subsidy-guide title; enquiry forms need name + mobile only
 - Approved by: Venu (1 Dec 2026)
 - Backup branch before change: `backup-2026-12-01-before-pto-subsidy-forms`
