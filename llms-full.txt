@@ -14,7 +14,7 @@
 - See it working: if a model is not at the showroom when you visit, we put you in touch with a farmer near you who owns one, so you can see it at work
 - Finance partners (11): John Deere Financial India Pvt Ltd, State Bank of India, Axis Bank, Kotak Mahindra Bank, IndusInd Bank, HDFC Bank, DCB Bank, Shriram Finance, Sundaram Finance, L&T Finance, Cholamandalam Finance
 - Warranty: John Deere tractors carry a 5-year / 5,000-hour warranty, free and transferable, valid with scheduled service at an authorised workshop
-- Indicative tractor prices, tractor only (lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval: ₹1.2 lakh up to 48 HP, ₹1.5 lakh from 50 HP; upper figure is the MRP): 5105 ₹6.20 – 8.80 lakh (2WD ₹6.20 – 7.40, 4WD ₹7.60 – 8.80); 5039D PowerPro 2WD ₹6.40 – 7.60 lakh; 5045D PowerPro ₹7.40 – 10.00 lakh (2WD ₹7.40 – 8.60, 4WD ₹8.80 – 10.00); 5050D ₹7.80 – 11.00 lakh (2WD ₹7.80 – 9.30, 4WD ₹9.50 – 11.00); 3036EN ₹8.10 – 9.30 lakh; 5036D ₹5.50 – 6.70 lakh; 5042D PowerPro ₹6.80 – 8.00 lakh; 5310 PowerTech ₹9.30 – 13.70 lakh (2WD ₹9.30 – 10.80, 4WD ₹12.20 – 13.70); 5405 PowerTech ₹9.50 – 14.40 lakh (2WD ₹9.50 – 11.00, 4WD ₹12.90 – 14.40); 5075E PowerTech ₹16.10 – 17.60 lakh
+- Indicative tractor prices, tractor only (lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval: ₹1.2 lakh for 20–40 PTO HP, ₹1.5 lakh above 40 PTO HP; upper figure is the MRP): 5105 ₹6.20 – 8.80 lakh (2WD ₹6.20 – 7.40, 4WD ₹7.60 – 8.80); 5039D PowerPro 2WD ₹6.40 – 7.60 lakh; 5045D PowerPro ₹7.40 – 10.00 lakh (2WD ₹7.40 – 8.60, 4WD ₹8.80 – 10.00); 5050D ₹7.80 – 11.00 lakh (2WD ₹7.80 – 9.30, 4WD ₹9.50 – 11.00); 3036EN ₹8.10 – 9.30 lakh; 5036D ₹5.50 – 6.70 lakh; 5042D PowerPro ₹6.80 – 8.00 lakh; 5310 PowerTech ₹9.30 – 13.70 lakh (2WD ₹9.30 – 10.80, 4WD ₹12.20 – 13.70); 5405 PowerTech ₹9.50 – 14.40 lakh (2WD ₹9.50 – 11.00, 4WD ₹12.90 – 14.40); 5075E PowerTech ₹16.10 – 17.60 lakh
 - Implements, fitments and accessories cost extra. On-road price (with registration and insurance) is quoted on request on WhatsApp +91 89085 89085. EMI and exchange values from the website calculators are indicative
 
 ## Official profiles
@@ -891,7 +891,7 @@ Best suited for | Dry and wet farming (as described by John Deere)4WD for wet pa
 
 Full specs › | Full specs › | Full specs › | Full specs ›
 
-Indicative price, tractor only, in ₹ lakh. The lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval (₹1.2 lakh up to 48 HP; ₹1.5 lakh for the 50 HP 5050D); the upper figure is the MRP. Implements, fitments and accessories cost extra. On-road price (with registration and insurance) on request.
+Indicative price, tractor only, in ₹ lakh. The lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval (₹1.2 lakh up to 40 PTO HP; ₹1.5 lakh for the 5050D); the upper figure is the MRP. Implements, fitments and accessories cost extra. On-road price (with registration and insurance) on request.
 
 ### Questions about choosing a model
 
@@ -913,7 +913,7 @@ Yes. All four carry John Deere’s 5-year / 5,000-hour warranty, free and transf
 
 Q: What are the prices of these tractors in Ganjam?
 
-Indicative prices for the tractor only: 5105 ₹6.20 – 8.80 lakh, 5039D PowerPro ₹6.40 – 7.60 lakh, 5045D PowerPro ₹7.40 – 10.00 lakh and 5050D ₹7.80 – 11.00 lakh. The lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval (₹1.2 lakh up to 48 HP, ₹1.5 lakh for the 5050D); the upper figure is the MRP. Implements and accessories cost extra. WhatsApp 89085 89085 for today’s on-road price in Ganjam.
+Indicative prices for the tractor only: 5105 ₹6.20 – 8.80 lakh, 5039D PowerPro ₹6.40 – 7.60 lakh, 5045D PowerPro ₹7.40 – 10.00 lakh and 5050D ₹7.80 – 11.00 lakh. The lower figure is after the Odisha government subsidy, subject to eligibility and DBT approval (₹1.2 lakh up to 40 PTO HP, ₹1.5 lakh for the 5050D); the upper figure is the MRP. Implements and accessories cost extra. WhatsApp 89085 89085 for today’s on-road price in Ganjam.
 
 ---
 
@@ -2408,7 +2408,7 @@ Read the guide ›
 
 #### Odisha tractor subsidy 2026: how to apply in Ganjam
 
-₹1.2 lakh up to 48 HP, ₹1.5 lakh from 50 HP. FM-DBT steps, documents, permit time limits and the December–January target dates.
+₹1.2 lakh for 20–40 PTO HP, ₹1.5 lakh above 40 PTO HP. FM-DBT steps, documents, permit time limits and the December–January target dates.
 
 Read the guide ›
 
@@ -2433,7 +2433,7 @@ ODISHA SUBSIDY GUIDE · UPDATED 17 NOV 2026
 
 ## Odisha tractor subsidy 2026: how to apply in Ganjam
 
-Under Odisha’s DBT farm mechanisation scheme, a Ganjam farmer gets ₹1,20,000 off a tractor up to 48 HP, or ₹1,50,000 for 50 HP and above, paid into the farmer’s Aadhaar-linked bank account. You book on the FM-DBT portal while Ganjam has target, choose an enlisted dealer, and finish payment and delivery within the permit’s validity.
+Under Odisha’s DBT farm mechanisation scheme, a Ganjam farmer gets ₹1,20,000 off a tractor of 20–40 PTO HP, or ₹1,50,000 above 40 PTO HP, paid into the farmer’s Aadhaar-linked bank account. You book on the FM-DBT portal while Ganjam has target, choose an enlisted dealer, and finish payment and delivery within the permit’s validity.
 
 By M Krishna Reddy, Managing Director, Sabita Traders · Published 17 Nov 2026 · Updated 21 Nov 2026 · 6 min read
 
@@ -2441,7 +2441,7 @@ WhatsApp for help applying Check your tractor’s HP band
 
 ### Quick answer
 
-- Subsidy: ₹1,20,000 for tractors up to 48 HP; ₹1,50,000 for 50 HP and above (subject to eligibility and DBT approval).
+- Subsidy: ₹1,20,000 for tractors of 20–40 PTO HP; ₹1,50,000 above 40 PTO HP (subject to eligibility and DBT approval).
 
 - Where to apply: register once on Go-Sugam, then book on the FM-DBT portal ( fmdbt.agriodisha.nic.in).
 
@@ -2453,13 +2453,13 @@ WhatsApp for help applying Check your tractor’s HP band
 
 ### How much is the Odisha tractor subsidy in 2026?
 
-The subsidy depends on the tractor’s engine power:
+The subsidy depends on the tractor’s PTO horsepower, not its engine HP (Odisha Pattern of Assistance, from April 2025):
 
-Tractor power | Subsidy | John Deere models in this band
+PTO HP band | Subsidy | John Deere models in this band
 
-Up to 48 HP | ₹1,20,000 | 3036EN (35 HP, 4WD), 5036D (36 HP, 2WD), 5105 (40 HP, 2WD & 4WD), 5039D PowerPro (41 HP, 2WD), 5042D PowerPro (44 HP, 2WD), 5045D PowerPro (46 HP, 2WD & 4WD)
+Above 20 up to 40 PTO HP | ₹1,20,000 | 3036EN (35 HP, 4WD), 5036D (36 HP, 2WD), 5105 (40 HP, 2WD & 4WD), 5039D PowerPro (41 HP, 2WD), 5042D PowerPro (44 HP, 2WD), 5045D PowerPro (46 HP, 2WD & 4WD)
 
-50 HP and above | ₹1,50,000 | 5050D (50 HP, 2WD & 4WD), 5310 (57 HP, 2WD & 4WD), 5405 (63 HP, 2WD & 4WD), 5075E (76 HP, 4WD)
+Above 40 up to 70 PTO HP | ₹1,50,000 | 5050D (50 HP, 2WD & 4WD), 5310 (57 HP, 2WD & 4WD), 5405 (63 HP, 2WD & 4WD), 5075E (76 HP, 4WD)
 
 Subsidy amounts are set by the Government of Odisha and are paid only after DBT approval. Implements such as rotavators and cultivators have their own subsidy under the same programme.
 
@@ -2565,11 +2565,11 @@ Tractor on-road price: what is added to the MRP ›
 
 Q: How much subsidy do I get on a John Deere 5045D?
 
-The 5045D PowerPro is 46 HP, so it falls in the up-to-48 HP band: ₹1,20,000, subject to eligibility and DBT approval.
+The 5045D PowerPro (46 HP engine) falls in the 20–40 PTO HP band: ₹1,20,000, subject to eligibility and DBT approval.
 
 Q: How much subsidy do I get on a 50 HP tractor like the 5050D?
 
-₹1,50,000. Tractors of 50 HP and above get the higher amount, subject to eligibility and DBT approval.
+₹1,50,000. Tractors above 40 PTO HP, like the 5050D, get the higher amount, subject to eligibility and DBT approval.
 
 Q: Where do I apply for the Odisha tractor subsidy?
 
@@ -3184,7 +3184,7 @@ Subsidy slots are released in rounds, and Ganjam’s share can fill within hours
 
 - Keep your documents and loan file ready before release day.
 
-- Decide your model in advance: ₹1,20,000 subsidy up to 48 HP, ₹1,50,000 from 50 HP ( see which models).
+- Decide your model in advance: ₹1,20,000 subsidy for 20–40 PTO HP, ₹1,50,000 above 40 PTO HP ( see which models).
 
 - WhatsApp us before the release date and we help you book at 3 PM.
 
@@ -3204,11 +3204,11 @@ A permit is valid for 30 days if you pay yourself and 45 days with a bank loan. 
 
 This is not a lifetime ban. Clause 2.1 of the 2026 rules allows the subsidy again on the same machine after its 5-year moratorium, at 100%, 75% and 50% of the normal assistance for the first, second and third purchase.
 
-Tractor power | First subsidy | Second subsidy (75%)*
+PTO HP band | First subsidy | Second subsidy (75%)*
 
-Up to 48 HP | ₹1,20,000 | about ₹90,000
+Above 20 up to 40 PTO HP | ₹1,20,000 | about ₹90,000
 
-50 HP and above | ₹1,50,000 | about ₹1,12,500
+Above 40 up to 70 PTO HP | ₹1,50,000 | about ₹1,12,500
 
 *Our calculation from the official 75% rule. Confirm the amount with your Block Agriculture Officer.
 
@@ -3503,7 +3503,7 @@ Ask which tractor suits my land See the models
 
 - Two implements for puddling: the Paddy Special Rotary Tiller and the Puddler cum Leveler.
 
-- Subsidy: ₹1.2 lakh up to 48 HP, ₹1.5 lakh for 50 HP and above. Implements have their own subsidy for tractor owners.
+- Subsidy: ₹1.2 lakh for 20–40 PTO HP, ₹1.5 lakh above 40 PTO HP. Implements have their own subsidy for tractor owners.
 
 ### 1. Why puddling matters in Ganjam
 
@@ -3650,7 +3650,7 @@ Ask for your on-road price in writing Send us the model and your village. We bre
 
 ### 3. How the subsidy lowers your cost
 
-Under Odisha’s DBT farm mechanisation scheme, the subsidy is ₹1,20,000 for tractors up to 48 HP and ₹1,50,000 for 50 HP and above, subject to eligibility. It is paid into your Aadhaar-linked bank account after the dealer’s verification, so plan to pay the full price first, from your own money or a loan. Our Odisha tractor subsidy guide explains how to book and the next target dates.
+Under Odisha’s DBT farm mechanisation scheme, the subsidy is ₹1,20,000 for tractors of 20–40 PTO HP and ₹1,50,000 above 40 PTO HP, subject to eligibility. It is paid into your Aadhaar-linked bank account after the dealer’s verification, so plan to pay the full price first, from your own money or a loan. Our Odisha tractor subsidy guide explains how to book and the next target dates.
 
 ### 4. If you take a loan
 
@@ -3770,7 +3770,7 @@ Lift capacity through the full lift range at the coupling points. Specs: John De
 - Implements: the John Deere Puddler cum Leveler needs 44 HP or more, so it suits the 5045D or 5050D. The Paddy Special Rotary Tiller works with the 5105, 5045D and 5050D. See all implements.
 - Weight: 1,760 kg for the 5105 and 5039D, 1,850 kg for the 5045D and 1,880 kg for the 5050D (John Deere India figures).
 ### 5. The subsidy narrows the gap to 50 HP
-Odisha’s tractor subsidy is ₹1.2 lakh up to 48 HP and ₹1.5 lakh for 50 HP and above. So the 5050D gets ₹30,000 more subsidy than the 5045D:
+Odisha’s tractor subsidy is ₹1.2 lakh for 20–40 PTO HP and ₹1.5 lakh above 40 PTO HP. So the 5050D gets ₹30,000 more subsidy than the 5045D:
 
 - 4WD: the MRP gap between the 5045D and 5050D is ₹1.00 lakh; after subsidy it is ₹70,000.
 - 2WD: the MRP gap is ₹70,000; after subsidy it is ₹40,000.
@@ -3825,7 +3825,7 @@ By M Krishna Reddy, Managing Director, Sabita Traders · Published 26 Nov 2026 �
 ### Quick answer
 - Wet paddy you puddle: 5045D PowerPro 4WD (46 HP). The 5036D is 2WD only, and John Deere’s Puddler cum Leveler needs 44 HP or more.
 - Dry or upland land, tight budget: 5036D (36 HP), ₹5.50 lakh after subsidy: ₹1.90 lakh less than the 5045D 2WD.
-- Same subsidy: both get ₹1.2 lakh (up to 48 HP), so the price gap does not shrink after subsidy.
+- Same subsidy: both get ₹1.2 lakh (20–40 PTO HP band), so the price gap does not shrink after subsidy.
 - Both: John Deere 3029D 3-cylinder engine, oil-immersed brakes, power steering, 60 L tank and the 5-year / 5,000-hour warranty.
 ### 1. Start with your land, not the acres
 A small farm can still need a 46 HP tractor if the land is wet. What decides it is the work you do most:
@@ -3884,7 +3884,7 @@ Q: How much more does the 5045D cost than the 5036D?
 After the Odisha subsidy, the 5036D is ₹5.50 lakh, the 5045D PowerPro 2WD ₹7.40 lakh and the 4WD ₹8.80 lakh: ₹1.90 lakh and ₹3.30 lakh more (tractor only, indicative). Both get the same ₹1.2 lakh subsidy, so the gap is the same before and after subsidy.
 
 Q: Do the 5036D and 5045D get the same subsidy?
-Yes. Odisha’s tractor subsidy is ₹1.2 lakh for tractors up to 48 HP, which covers both, subject to eligibility and DBT approval.
+Yes. Odisha’s tractor subsidy is ₹1.2 lakh for tractors of 20–40 PTO HP, which covers both, subject to eligibility and DBT approval.
 
 Q: Which lifts more, the 5036D or the 5045D?
 The 5045D PowerPro lifts 1,800 kg and the 5036D 1,600 kg, through the full lift range at the coupling points (John Deere India figures).

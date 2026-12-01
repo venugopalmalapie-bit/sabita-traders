@@ -6,6 +6,14 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-01 – Subsidy slabs by PTO HP; subsidy-guide title; enquiry forms need name + mobile only
+- Approved by: Venu (1 Dec 2026)
+- Backup branch before change: `backup-2026-12-01-before-pto-subsidy-forms`
+- Subsidy wording on 28 pages (EN + Odia) plus llms.txt and llms-full.txt: "₹1.2 lakh up to 48 HP / ₹1.5 lakh from 50 HP" replaced with the official slabs from the Odisha Pattern of Assistance w.e.f. April 2025 (ofmrdc.odisha.gov.in/permanentFiles/13562.pdf): ₹1,20,000 for above 20 up to 40 PTO HP, ₹1,50,000 for above 40 up to 70 PTO HP. Subsidy-guide and second-purchase tables now show PTO HP bands. Model amounts unchanged (5105, 5039D, 5045D at ₹1.2 lakh and 5050D at ₹1.5 lakh confirmed by Ganjam FarmDBT permits 2023-26).
+- Subsidy guide (EN + Odia): new title "Odisha Tractor Subsidy 2026: Amount, Eligibility & How to Apply" and new meta/OG description (up to ₹1.5 lakh, eligibility, FM-DBT steps, what to do if rejected).
+- Enquiry forms on 24 pages (EN + Odia): only name and mobile required; village marked optional; disabled button reads "Enter name and mobile to send". WhatsApp message drops "from …" when no village is given. Service-booking form unchanged.
+- Ganjam blocks page: WhatsApp message said "near Aska" for every block; now "in Ganjam".
+
 ## 2026-11-26 – Odia font after page load; new post "5036D or 5045D"; puddling-guide link fix
 - Approved by: Venu (26 Nov 2026)
 - Backup branch before change: `backup-2026-11-26-before-odia-font-5036d-post`

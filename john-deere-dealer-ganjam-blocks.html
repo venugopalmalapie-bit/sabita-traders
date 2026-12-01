@@ -660,8 +660,8 @@ class Component extends DCLogic {
   renderVals() {
     const wa = (t) => 'https://wa.me/918908589085?text=' + encodeURIComponent(t);
     const f = this.state;
-    const ok = f.name.trim() && /^\d{10}$/.test(f.phone.replace(/\D/g, '').slice(-10)) && f.village.trim();
-    const msg = 'Hi, I am ' + f.name + ' from ' + f.village + ', near Aska (' + f.phone + '). Please call me about a John Deere tractor.';
+    const ok = f.name.trim() && /^\d{10}$/.test(f.phone.replace(/\D/g, '').slice(-10));
+    const msg = 'Hi, I am ' + f.name + (f.village ? ' from ' + f.village + ',' : '') + ' in Ganjam (' + f.phone + '). Please call me about a John Deere tractor.';
     const more = { models: [
       { name: '5045D PowerPro 2WD/4WD', hp: '46 HP', series: 'Our best seller', img: 'images/john-deere-5045d-powerpro-4wd-tractor.webp', href: 'john-deere-5045d-powerpro.html' },
       { name: '5050D 2WD/4WD', hp: '50 HP', series: 'D Series', img: 'images/john-deere-5050d-tractor.webp', href: 'john-deere-5050d.html' },
@@ -671,7 +671,7 @@ class Component extends DCLogic {
     return Object.assign({
       f, on: { name: (e) => this.setState({ name: e.target.value }), phone: (e) => this.setState({ phone: e.target.value }), village: (e) => this.setState({ village: e.target.value }) },
       waLink: ok ? wa(msg) : '#enquiry-form',
-      btnLabel: ok ? 'Send on WhatsApp' : 'Fill name, mobile and village',
+      btnLabel: ok ? 'Send on WhatsApp' : 'Enter name and mobile to send',
       btnStyle: 'grid-column:1 / -1;' + (ok ? 'background:#177A42;color:#FFFFFF' : 'background:#D9DACF;color:#5C5A52;pointer-events:none')
     }, typeof more === 'object' ? more : {});
   }
