@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-02 – Post "5045D or 5050D" rewritten: choose by your work (own fields plus hire work)
+- Approved by: Venu (2 Dec 2026)
+- Backup branch before change: `backup-2026-12-02-before-5050d-post-rewrite`
+- Post john-deere-5045d-vs-5050d-paddy-ganjam.html (EN + Odia): "8–15 acres" framing removed (most Ganjam farmers are marginal). New title "John Deere 5045D or 5050D in Ganjam: Own Fields Plus Hire Work"; advice by work (own fields plus hire nearby → 5045D PowerPro 4WD; hire across many villages or road haulage → 5050D); "small land is no barrier to the subsidy" (Modified Operational Modality 2026, cl. 2.1); WhatsApp CTAs "Get model + EMI for my work" with village/work prefill; 5 FAQs; 6 min read. Blog cards (EN + Odia), llms.txt and llms-full.txt updated.
+
 ## 2026-12-02 – Lapsed subsidy permit: re-apply after 60 days; new post "5045D or 5050D"
 - Approved by: Venu (2 Dec 2026)
 - Backup branch before change: `backup-2026-12-02-before-60day-rule-5050d-post`
