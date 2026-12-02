@@ -2508,11 +2508,11 @@ WhatsApp for help applying Check your tractor’s HP band
 
 - Permit: valid 30 days if you pay yourself, 45 days with a bank loan.
 
-- Next tractor target top-ups: 1 Dec and 15 Dec 2026, 1 Jan and 15 Jan 2027. Booking reopens at 3 PM on those days.
+- Next tractor target top-ups: 15 Dec 2026, 1 Jan and 15 Jan 2027. Booking reopens at 3 PM on those days.
 
 - Payment: the subsidy goes into your Aadhaar-linked bank account after the dealer’s verification.
 
-Official sources: FM-DBT portal · Go-Sugam · Krushak Odisha · Operational Modality 2026 (PDF). Facts checked against these on 21 Nov 2026.
+Official sources: FM-DBT portal · Go-Sugam · Krushak Odisha · Operational Modality 2026 (PDF). Facts checked against these on 2 Dec 2026.
 
 ### How much is the Odisha tractor subsidy in 2026?
 
@@ -2578,7 +2578,7 @@ Month | Target top-up dates
 
 November 2026 | 2 Nov and 16 Nov (done)
 
-December 2026 | 1 Dec and 15 Dec
+December 2026 | 1 Dec (done) and 15 Dec
 
 January 2027 | 1 Jan and 15 Jan
 
@@ -2594,11 +2594,11 @@ Permit, with a bank loan | 45 days
 
 Change of model | Once, within 25 days
 
-If the permit lapses | Re-apply after 3 months
+If the permit lapses | Re-apply after 60 days
 
 ### Can you take the subsidy with a tractor loan?
 
-Yes. Start the loan file before you book, because the bank must issue the delivery order within the 45-day permit. If the loan is late, the permit can lapse and you would have to wait 3 months to re-apply.
+Yes. Start the loan file before you book, because the bank must issue the delivery order within the 45-day permit. If the loan is late, the permit can lapse and you would have to wait 60 days to re-apply.
 
 We work with John Deere Financial, banks and finance companies. For a tractor loan, your CIBIL score should be above 700. Use our EMI calculator to plan the down payment and instalments.
 
@@ -2640,7 +2640,7 @@ Register once on Go-Sugam, then book the tractor and get the permit on the FM-DB
 
 Q: When is the next tractor booking date in Ganjam?
 
-New tractor targets are uploaded on 1 Dec and 15 Dec 2026, and on 1 Jan and 15 Jan 2027. Booking reopens at 3 PM on those days.
+The next tractor targets are uploaded on 15 Dec 2026, and on 1 Jan and 15 Jan 2027. Booking reopens at 3 PM on those days.
 
 Q: What CIBIL score do I need for a tractor loan?
 
@@ -3193,7 +3193,7 @@ SUBSIDY HELP · UPDATED 20 NOV 2026
 
 ## Not eligible for the tractor subsidy? Here is what you can still do
 
-Most reasons for missing the Odisha tractor subsidy are temporary or can be fixed. If the target was full, book in the next release. If your permit lapsed, apply again after 3 months. If you took a subsidy in the last 5 years, you can get it again once the 5 years are over, at a reduced amount. If you can’t wait, a tractor loan with a trade-in or a co-applicant can get you a tractor this season.
+Most reasons for missing the Odisha tractor subsidy are temporary or can be fixed. If the target was full, book in the next release. If your permit lapsed, apply again after 60 days. If you took a subsidy in the last 5 years, you can get it again once the 5 years are over, at a reduced amount. If you can’t wait, a tractor loan with a trade-in or a co-applicant can get you a tractor this season.
 
 By M Krishna Reddy, Managing Director, Sabita Traders · Published 20 Nov 2026 · 7 min read
 
@@ -3201,9 +3201,9 @@ Ask us your best route Find your reason
 
 ### Quick answer
 
-- Target full? Book in the next release: 1 Dec and 15 Dec 2026, 1 Jan and 15 Jan 2027, from 3 PM.
+- Target full? Book in the next release: 15 Dec 2026, 1 Jan and 15 Jan 2027, from 3 PM.
 
-- Permit lapsed? Apply again 3 months after it expired.
+- Permit lapsed? Apply again 60 days after it expired.
 
 - Subsidy in the last 5 years? After 5 years you can get it again, at 75% of the normal amount the second time.
 
@@ -3211,7 +3211,7 @@ Ask us your best route Find your reason
 
 - Can’t wait? Buy now with a tractor loan, a trade-in or a co-applicant.
 
-Official sources: FM-DBT portal · Go-Sugam · Krushak Odisha · Operational Modality 2026 (PDF). Facts checked against these on 20 Nov 2026.
+Official sources: FM-DBT portal · Go-Sugam · Krushak Odisha · Operational Modality 2026 (PDF). Facts checked against these on 2 Dec 2026.
 
 Haven’t applied yet? Start with our Odisha tractor subsidy 2026 guide.
 
@@ -3225,7 +3225,7 @@ No Farmer ID or Go-Sugam registration | You can’t book without them | Register
 
 Ganjam target was full | No slots left in that release | Book in the next release, or buy now with a loan | Up to 2 weeks | Ask us ›
 
-Permit lapsed | Payment or bank delivery order came too late | Get the loan ready, apply again after 3 months | 3 months | Ask us ›
+Permit lapsed | Payment or bank delivery order came too late | Get the loan ready, apply again after 60 days | 60 days | Ask us ›
 
 Subsidy taken in the last 5 years | You are inside the 5-year waiting period | Wait (reduced subsidy) or buy with a loan | Until 5 years end | Ask us ›
 
@@ -3245,7 +3245,7 @@ You don’t need to own land. Odisha’s farm mechanisation rules say every farm
 
 ### 2. “The target was full”
 
-Subsidy slots are released in rounds, and Ganjam’s share can fill within hours. The Agriculture Department’s notice of 31 Oct 2026 lists the next tractor target releases as 1 Dec and 15 Dec 2026, and 1 Jan and 15 Jan 2027, with booking reopening at 3 PM.
+Subsidy slots are released in rounds, and Ganjam’s share can fill within hours. The Agriculture Department’s notice of 31 Oct 2026 lists the tractor target releases as 1 Dec (done) and 15 Dec 2026, and 1 Jan and 15 Jan 2027, with booking reopening at 3 PM.
 
 - Keep your documents and loan file ready before release day.
 
@@ -3259,9 +3259,9 @@ Missed the target? Don’t miss the next one. Send us your village and the tract
 
 ### 3. “My permit lapsed”
 
-A permit is valid for 30 days if you pay yourself and 45 days with a bank loan. Under clause 5.11 of the official rules, a farmer whose booking or permit lapses must apply again after three months from the date the last permit expired.
+A permit is valid for 30 days if you pay yourself and 45 days with a bank loan. Under clause 5.11 of the official rules, a farmer whose booking or permit lapses must apply again 60 days after the date the last permit expired.
 
-- Use the 3 months to get the bank loan approved in principle, so the bank can issue its delivery order quickly next time.
+- Use the 60 days to get the bank loan approved in principle, so the bank can issue its delivery order quickly next time.
 
 - Note the date you can apply again, and book on the first target release after it.
 
@@ -3357,11 +3357,11 @@ Odisha’s rules let any farmer registered on Krushak Odisha and Go-Sugam, with 
 
 Q: My subsidy permit lapsed. When can I apply again?
 
-Three months after the date your last permit expired.
+60 days after the date your last permit expired.
 
 Q: When are the next tractor subsidy target releases in Ganjam?
 
-Per the Agriculture Department notice of 31 Oct 2026: 1 Dec and 15 Dec 2026, and 1 Jan and 15 Jan 2027. Tractor booking reopens at 3 PM on those days.
+Per the Agriculture Department notice of 31 Oct 2026, the next releases are 15 Dec 2026, and 1 Jan and 15 Jan 2027. Tractor booking reopens at 3 PM on those days.
 
 Q: Can I buy a tractor on loan without the subsidy?
 
