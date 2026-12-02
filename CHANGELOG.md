@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-02 – Lapsed subsidy permit: re-apply after 60 days; new post "5045D or 5050D"
+- Approved by: Venu (2 Dec 2026)
+- Backup branch before change: `backup-2026-12-02-before-60day-rule-5050d-post`
+- Subsidy facts (14 pages EN + Odia, llms.txt, llms-full.txt): per the FM-DBT "Modified Operational Modality 2026" (letter 32566, 25 Nov 2026, clause 5.11), a farmer whose booking or permit lapses can apply again 60 days after the last permit expired (was "3 months"). 1 Dec 2026 tractor top-up now shown as done; next releases 15 Dec 2026, 1 Jan and 15 Jan 2027 (3 PM). Source links point to fmdbt.agriodisha.nic.in/assets/pdf/32566.pdf ("Modified Operational Modality 2026 (PDF)"). "Facts checked against these on" updated to 2 Dec 2026 on the subsidy guide and the not-eligible post.
+- New blog post (EN + Odia): "John Deere 5045D or 5050D for 8–15 acres of paddy in Ganjam?" (john-deere-5045d-vs-5050d-paddy-ganjam.html). Specs from deere.co.in checked 2 Dec 2026; approved price ranges only; FAQPage schema. Added to blog.html (EN + Odia), sitemap.xml, llms.txt and llms-full.txt.
+
 ## 2026-12-01 – Exchange: no online values; showroom inspection by our exchange partner
 - Approved by: Venu (1 Dec 2026)
 - Backup branch before change: `backup-2026-12-01-before-exchange-page`
