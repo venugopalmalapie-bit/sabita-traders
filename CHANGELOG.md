@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-02 – News: lapsed permit re-apply after 60 days (Resources page + subsidy-not-approved post)
+- Approved by: Venu (2 Dec 2026)
+- Backup branch before change: `backup-2026-12-02-before-news-60-day-rule`
+- Resources page (EN + Odia), "Latest from the Agriculture Department": new 25 Nov 2026 item "Lapsed permit? Re-apply after 60 days, not 3 months" (Modified Operational Modality 2026, cl. 5.11; booking 10 days, permit 30/45 days). Sources line now "latest 25 Nov 2026" and names the modified rules.
+- Subsidy-not-approved post (EN + Odia): "Updated 25 Nov 2026" notice above the Quick answer; dateModified 2 Dec 2026.
+
 ## 2026-12-02 – Post "5045D or 5050D" rewritten: choose by your work (own fields plus hire work)
 - Approved by: Venu (2 Dec 2026)
 - Backup branch before change: `backup-2026-12-02-before-5050d-post-rewrite`
