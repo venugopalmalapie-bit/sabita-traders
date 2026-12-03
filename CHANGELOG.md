@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-03 – Delivered count 340+ → 400+
+- Approved by: Venu (3 Dec 2026)
+- Backup branch before change: `backup-2026-12-03-before-400plus`
+- "340+ John Deere tractors delivered / at work" changed to "400+" on 14 pages (EN + Odia: home stats and badge, About, facts page, 4 blog posts) plus llms.txt and llms-full.txt. Basis: 346 tractors in the John Deere population file (to Sep 2023) + 63 later deliveries in the Sabita register = 409.
+- Not changed: Ganjam blocks page (EN + Odia) and its llms entry keep "340+ tractors in 235 villages", because all its block, village and survival figures come from the Oct 2023 John Deere file.
+
 ## 2026-12-02 – News: lapsed permit re-apply after 60 days (Resources page + subsidy-not-approved post)
 - Approved by: Venu (2 Dec 2026)
 - Backup branch before change: `backup-2026-12-02-before-news-60-day-rule`
