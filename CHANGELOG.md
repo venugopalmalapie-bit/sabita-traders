@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – On-road price guide: typical registration and insurance amounts
+- Approved by: Venu (4 Dec 2026: RTO is 2.5% + 2.5% of the listed price; insurance about ₹11,500)
+- Backup branch before change: `backup-2026-12-04-before-onroad-amounts`
+- On-road price post (EN + Odia), Quick answer: new line "registration (road tax and fees) comes to about 5% of the tractor's listed price, and first-year insurance to about ₹11,500"; exact figures still on WhatsApp.
+
 ## 2026-12-04 – EMI page targets "John Deere EMI calculator"; links to the 5045D vs 5050D post
 - Approved by: Venu (4 Dec 2026, standing OK for obvious improvements)
 - Backup branch before change: `backup-2026-12-04-before-emi-title-links`
