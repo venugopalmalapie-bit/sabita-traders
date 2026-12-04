@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-05 – Author M Krishna Reddy linked to his LinkedIn profile (EN + Odia)
+- Approved by: Venu (5 Dec 2026)
+- Backup branch before change: `backup-2026-12-05-before-author-linkedin`
+- All blog posts (EN + Odia): author name in "About the author" now links to https://www.linkedin.com/in/mkrishnareddy-sabitatraders; BlogPosting author Person gets "url" + "sameAs" (also Blog schema on blog.html). sitemap lastmod updated.
+
 ## 2026-12-04 – New post: Farm mechanisation melas in Ganjam 2026-27 (EN + Odia) + news item + internal links
 - Approved by: Venu (4 Dec 2026: "Prepare and post ... write a blogpost as well ... do the back linking")
 - Backup branch before change: `backup-2026-12-04-before-mela-post`
