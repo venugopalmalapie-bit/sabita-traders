@@ -6,6 +6,13 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – New post: Farm mechanisation melas in Ganjam 2026-27 (EN + Odia) + news item + internal links
+- Approved by: Venu (4 Dec 2026: "Prepare and post ... write a blogpost as well ... do the back linking")
+- Backup branch before change: `backup-2026-12-04-before-mela-post`
+- New: farm-mechanisation-mela-ganjam-2026.html and or/farm-mechanisation-mela-ganjam-2026.html (from the official SOP, letter 30 Nov 2026, FM-DBT portal 2 Dec 2026, Annexure-1 schedule: Chhatrapur and Bhanjanagar Nov–Dec 2026; Berhampur district mela Dec 2026 – Jan 2027). BlogPosting + FAQPage + Breadcrumb schema; mela WhatsApp prefills.
+- Resources (EN + OR): news item "2 Dec 2026 – Farm mechanisation melas: three in Ganjam", "Ganjam mela 2026-27" button, sources "latest 2 Dec 2026".
+- Internal links to the post: blog (card + Blog schema), subsidy guide (Quick answer line + Read next), not-eligible post and on-road post (Read next), EN + OR.
+- sitemap.xml (+2 URLs, 8 lastmods), llms.txt, llms-full.txt.
 ## 2026-12-04 – Homepage: "Watch our film" section (EN + Odia)
 - Approved by: Venu (4 Dec 2026: "lets do that", "and have it indexed")
 - Backup branch before change: `backup-2026-12-04-before-film-embed`
