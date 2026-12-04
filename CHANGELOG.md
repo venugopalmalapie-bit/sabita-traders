@@ -6,6 +6,13 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – EMI page targets "John Deere EMI calculator"; links to the 5045D vs 5050D post
+- Approved by: Venu (4 Dec 2026, standing OK for obvious improvements)
+- Backup branch before change: `backup-2026-12-04-before-emi-title-links`
+- EMI page (EN + Odia): title, og/JSON-LD name, meta description and H1 now lead with "John Deere tractor EMI calculator" (GSC queries "john deere emi calculator", "john deere finance emi calculator"; page not in Google top 10).
+- 5045D and 5050D model pages (EN + Odia): added a link to the "5045D or 5050D" post next to the puddling-guide link (the post had only one internal link, from the blog).
+- llms.txt / llms-full.txt updated.
+
 ## 2026-12-03 – Delivered count 340+ → 400+
 - Approved by: Venu (3 Dec 2026)
 - Backup branch before change: `backup-2026-12-03-before-400plus`
