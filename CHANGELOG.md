@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – On-road guide: one sample worked example (5045D 2WD)
+- Approved by: Venu (4 Dec 2026: "a worked out sample example is fine", not one per model)
+- Backup branch before change: `backup-2026-12-04-before-onroad-sample`
+- On-road price post (EN + Odia), Quick answer: single sample 5045D 2WD MRP ₹8.60 lakh → about ₹9.12 lakh on-road; other models' breakdown on WhatsApp only.
+
 ## 2026-12-04 – On-road guide: typical RTO/insurance amounts removed
 - Approved by: Venu (4 Dec 2026: content should make farmers call, WhatsApp or visit; no figures that let them or competitors work out on-road prices)
 - On-road price post (EN + Odia): "Typical amounts" line removed; exact breakdown stays on WhatsApp.

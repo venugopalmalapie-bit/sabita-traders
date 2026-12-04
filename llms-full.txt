@@ -3713,6 +3713,8 @@ Get today’s on-road price What is added
 
 - With a loan: you pay the down payment, and the lender’s name is entered on the RC (hypothecation).
 
+- Sample: a John Deere 5045D 2WD with an MRP of ₹8.60 lakh comes to about ₹9.12 lakh on-road (RTO registration with road tax and fitness about ₹41,000, insurance about ₹11,500). The ₹1.5 lakh subsidy then comes into your bank account.
+
 - Exact figures: WhatsApp 89085 89085 for today’s on-road price. It depends on the model, variant, offers and your choices.
 
 ### 1. What the MRP covers
