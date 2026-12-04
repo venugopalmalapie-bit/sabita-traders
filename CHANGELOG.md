@@ -6,6 +6,10 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – On-road guide: typical RTO/insurance amounts removed
+- Approved by: Venu (4 Dec 2026: content should make farmers call, WhatsApp or visit; no figures that let them or competitors work out on-road prices)
+- On-road price post (EN + Odia): "Typical amounts" line removed; exact breakdown stays on WhatsApp.
+
 ## 2026-12-04 – On-road guide: RTO amount as ₹41,000
 - Approved by: Venu (4 Dec 2026: RTO and road tax including fitness cost about ₹41,000)
 - On-road price post (EN + Odia): "about 5% of listed price" replaced with "RTO registration, including road tax and fitness, comes to about ₹41,000".
