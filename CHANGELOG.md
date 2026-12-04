@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-04 – Homepage: "Watch our film" section (EN + Odia)
+- Approved by: Venu (4 Dec 2026: "lets do that", "and have it indexed")
+- Backup branch before change: `backup-2026-12-04-before-film-embed`
+- Homepage (EN + Odia): new film section under "What do you need?" with the YouTube embed (youtube-nocookie, lazy-loaded), WhatsApp and call buttons, link to YouTube; VideoObject added to the page JSON-LD. sitemap lastmod for both homepages set to 2026-12-04.
+
 ## 2026-12-04 – On-road guide: one sample worked example (5045D 2WD)
 - Approved by: Venu (4 Dec 2026: "a worked out sample example is fine", not one per model)
 - Backup branch before change: `backup-2026-12-04-before-onroad-sample`
