@@ -6,6 +6,9 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-06 (film v11)
+- Homepage (EN + OR): Mati Sabu Mane Rakhe embed, link and VideoObject now point to the corrected YouTube upload UoMwnELqZU8 (narration says 400+). Old video bE3UPe36Cww retired.
+
 ## 2026-12-06 – 400+ consistent on the blocks page
 - Blocks page (EN + Odia): headline stat 340+ → 400+ tractors delivered; villages 235 → 235+; meta/og/JSON-LD descriptions updated; source note now says 400+ is deliveries to date, village and block counts are John Deere records as of Oct 2023. llms.txt and llms-full.txt updated. Backup: backup-2026-12-06-before-400-blocks.
 
