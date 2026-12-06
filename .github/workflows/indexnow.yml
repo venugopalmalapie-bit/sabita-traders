@@ -1,0 +1,26 @@
+name: IndexNow ping
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      since:
+        description: "Ping pages changed since this commit (e.g. HEAD~3)"
+        required: false
+        default: "HEAD~1"
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for GitHub Pages to publish
+        run: sleep 90
+      - name: Ping IndexNow with changed pages
+        env:
+          BEFORE: ${{ github.event.inputs.since || github.event.before }}
+          AFTER: ${{ github.sha }}
+        run: python3 .github/scripts/indexnow.py
