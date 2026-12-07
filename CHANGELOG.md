@@ -6,6 +6,14 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-08 – shorter titles/descriptions, decision-guide links, ChatGPT feed
+- Titles shortened to fit Google results (EN + OR): 5039D, 5042D, 5045D, 5310, 5405, 5075E model pages ("Price in Odisha | Berhampur", "Specs" dropped), EMI calculator, Farm Mechanisation Mela. Same text in og/twitter tags and llms files.
+- Meta descriptions trimmed to ≤165 characters on 13 pages (EMI, exchange, subsidy guide, blocks (OR), puddling, Mela, on-road price, 5036D vs 5045D, facts) – same facts, fewer words.
+- Model pages now link to the decision guides: 5036D → 5036D vs 5045D; 5039D, 5042D, 5050D, 5105 → 40–50 HP guide; 5045D → both (EN + OR).
+- New: images/feed/*.jpg (JPEG copies of tractor photos) and feeds/chatgpt-products.jsonl.gz (ChatGPT Business Hub product feed, 15 variants, prices as on model pages).
+- Backup branch: backup-2026-12-08-before-titles-links.
+- Also 2026-12-07: favicon (ST on John Deere green) and automatic IndexNow on every push (.github/workflows/indexnow.yml).
+
 ## 2026-12-06 (film v11)
 - Homepage (EN + OR): Mati Sabu Mane Rakhe embed, link and VideoObject now point to the corrected YouTube upload UoMwnELqZU8 (narration says 400+). Old video bE3UPe36Cww retired.
 
