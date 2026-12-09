@@ -6,6 +6,9 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-10
+- Added Microsoft Clarity (project zqkavks6b9) to 70 pages: loads after page load, skipped for staff (?staff=1). Privacy page EN + Odia note added. Backup: backup-2026-12-10-before-clarity.
+
 ## 2026-12-09 – Homepage film loads YouTube only on tap (EN + OR)
 - Approved by: Venu (9 Dec 2026)
 - Backup branch before change: `backup-2026-12-09-before-home-video-facade`
