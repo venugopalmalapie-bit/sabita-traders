@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-09 – Homepage film loads YouTube only on tap (EN + OR)
+- Approved by: Venu (9 Dec 2026)
+- Backup branch before change: `backup-2026-12-09-before-home-video-facade`
+- Homepage (EN + OR): the film embed is now a thumbnail with a play button (same click-to-play as the model pages); the YouTube player loads only when a visitor taps it. No text change; VideoObject unchanged. Reason: PSI 9 Dec, Odia home 79 (TBT 870 ms) from ~950 KB YouTube player JS.
+
 ## 2026-12-08 – shorter titles/descriptions, decision-guide links, ChatGPT feed
 - Titles shortened to fit Google results (EN + OR): 5039D, 5042D, 5045D, 5310, 5405, 5075E model pages ("Price in Odisha | Berhampur", "Specs" dropped), EMI calculator, Farm Mechanisation Mela. Same text in og/twitter tags and llms files.
 - Meta descriptions trimmed to ≤165 characters on 13 pages (EMI, exchange, subsidy guide, blocks (OR), puddling, Mela, on-road price, 5036D vs 5045D, facts) – same facts, fewer words.
