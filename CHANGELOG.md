@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-11 – New blog post: John Deere Anubhuti app guide (EN + OR)
+- Approved by: Venu (11 Dec 2026, "Write and post a blog on our website about Anubhuti App, and the Guide, in both Odia and English")
+- Backup branch before change: `backup-2026-12-11-before-anubhuti-blog`
+- New post `john-deere-anubhuti-app-guide.html` + `or/` version (author M Krishna Reddy): quick answer, Odia video card, install / add tractor / book service / parts / features steps, free install help CTA, all 22 Ganjam blocks, 7 FAQs, sources (Play Store, App Store, JD India FAQ). Schema: BlogPosting (about: MobileApplication Anubhuti), FAQPage, BreadcrumbList; VideoObject added once the YouTube video is live.
+- Blog (EN + OR): new card first and in Blog schema. Farmer resources (EN + OR): new "Anubhuti app" section above Celebrations, plus jump button. Sitemap, llms.txt, llms-full.txt updated. New images: images/john-deere-anubhuti-app-odia-video(-480/-960).webp, images/og/john-deere-anubhuti-app-odia-video.jpg.
+
 ## 2026-12-10
 - Added Microsoft Clarity (project zqkavks6b9) to 70 pages: loads after page load, skipped for staff (?staff=1). Privacy page EN + Odia note added. Backup: backup-2026-12-10-before-clarity.
 
