@@ -6,6 +6,18 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-12 – New blog post: Mati Ra Raja film (EN + OR)
+- Approved by: Venu (12 Dec 2026, "Publish the blog on the website in English and Odia")
+- Backup branch before change: `backup-2026-12-12-before-mati-ra-raja-post`
+- New post `mati-ra-raja-john-deere-5045d-film.html` + `or/` version (author M Krishna Reddy), built from the Anubhuti post frame: "In short" box, the full film, story sections, 5045D facts, test-drive box, services, 22-block grid, 7 FAQs, "About this film" note, read-next links
+- Film is served from the site (`video/mati-ra-raja-odia-film-720p.mp4`, 25 MB, loads only when the visitor presses play) because it is not on YouTube yet. When it is uploaded, swap the player for the YouTube click-to-play card and add `embedUrl` to the VideoObject
+- Labelled on the page as a dramatisation with AI-created visuals and fictional characters (hero, under the film, FAQ, "About this film")
+- Wording matched to the live site: "400+ tractors delivered, at work in 235+ villages" (blocks page); service = Berhampur workshop + doorstep service on request (service and blocks pages); tractor facts only from the 5045D page (deere.co.in, Oct 2026). The film's own feature captions (piston cooling, rear axle) are not repeated on the page because they are not on our 5045D page
+- Structured data: BlogPosting, VideoObject (contentUrl = the MP4, 4 min 19 s, language Odia), FAQPage, BreadcrumbList; `video_play` event sent to GA4 on first play
+- Also: new first card on `blog.html` and `or/blog.html` (+ Blog structured data), `sitemap.xml` (72 URLs; blog pages lastmod 12 Dec), `llms.txt`, `llms-full.txt`; new images `images/mati-ra-raja-odia-film-john-deere-5045d*.webp` and `images/og/…jpg` (the film's thumbnail)
+- Odia text is a draft in the site's usual mixed Odia-English style; needs a native-speaker read
+- To undo: revert this commit (the video file stays in git history)
+
 ## 2026-12-11 – New blog post: John Deere Anubhuti app guide (EN + OR)
 - Approved by: Venu (11 Dec 2026, "Write and post a blog on our website about Anubhuti App, and the Guide, in both Odia and English")
 - Backup branch before change: `backup-2026-12-11-before-anubhuti-blog`
