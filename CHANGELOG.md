@@ -6,6 +6,15 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-15 – Facts page: listings, location IDs, start date, languages (EN + OR)
+- Approved by: Venu (15 Dec 2026, "Yes, Go Ahead" to changes 1–7)
+- Backup branch before change: `backup-2026-12-15-before-facts-listings`
+- `sabita-traders-facts.html` + `or/`: "Facts last checked" → 15 Dec 2026; new rows "Experience: family in the tractor business since 2012" and "Languages: Odia and English"; Map row adds OpenStreetMap link; new DIGIPIN row (5C4-87L-56J3); "Find us online" split into "Our official pages" (Facebook, Instagram, YouTube, LinkedIn) and "Listed on" (Google Maps, Bing Places, OpenStreetMap, IndiaMART, Justdial, TractorJunction); AboutPage dateModified 2026-12-15
+- `index.html` + `or/index.html` dealer schema: sameAs adds OpenStreetMap node 14491070479, Bing Places, TractorJunction Odisha dealers; adds foundingDate 2021 and knowsLanguage or, en
+- `llms.txt` + `llms-full.txt` Key facts: start 2021 / family since 2012, languages, DIGIPIN + OSM, "Also listed on"
+- `sitemap.xml`: lastmod 2026-12-15 for home and Facts pages (EN + OR)
+- Not yet: Mappls Pin t54dz7 (add after Mappls publishes the corrected listing)
+
 ## 2026-12-12 – New blog post: Mati Ra Raja film (EN + OR)
 - Approved by: Venu (12 Dec 2026, "Publish the blog on the website in English and Odia")
 - Backup branch before change: `backup-2026-12-12-before-mati-ra-raja-post`
