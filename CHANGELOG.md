@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-17 – Film page structured data fix (EN + OR)
+- Approved by: Venu (17 Dec 2026, "ok")
+- Backup branch before change: `backup-2026-12-17-before-film-schema-fix`
+- `mati-ra-raja-john-deere-5045d-film.html` + `or/`: the "about" item for the John Deere 5045D PowerPro changed from type Product to Thing. Google Search Console reported "Product snippets: 1 invalid item" because a Product needs price/offer details; the 5045D model page keeps its full Product data. No visible change.
+- `sitemap.xml` lastmod 2026-12-17 for both film pages
+
 ## 2026-12-17 – Facts page and dealer schema: add Hotfrog and Brownbook listings (EN + OR)
 - Approved by: Venu (17 Dec 2026, "ok go ahead")
 - Backup branch before change: `backup-2026-12-17-before-hotfrog-brownbook-links`
