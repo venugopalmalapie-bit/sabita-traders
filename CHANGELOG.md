@@ -11,7 +11,7 @@ Or restore a whole backup: repo → branch menu → pick the `backup-...` branch
 - Backup branch before change: `backup-2026-12-17-before-2wd-post-subsidy-recheck`
 - New `john-deere-2wd-or-4wd-ganjam.html` + `or/`: published 17 Dec 2026 (was planned for 15 Dec); linked from `blog.html` + `or/` and the puddling post (EN + OR)
 - Subsidy re-check (facts read 16 Dec): 15 Dec tractor target release marked done (next 1 Jan, 15 Jan 2027); "Facts checked" date 16 Dec 2026 on the subsidy guide, not-eligible post and mela post (EN + OR)
-- PTO HP clarity: subsidy guide FAQ asks about the "John Deere 5050D" (not "a 50 HP tractor"); answer and the table note say the band goes by PTO HP, not engine HP, and HP in brackets is engine HP; the 2WD/4WD post says the same (EN + OR)
+- PTO HP clarity: subsidy guide FAQ asks about the "John Deere 5050D" (not "a 50 HP tractor"); answer and the table note say the band goes by PTO HP, not engine HP, and HP in brackets is engine HP (source: Odisha Pattern of Assistance, April 2025; the FM-DBT model list does not show PTO HP per model); the 2WD/4WD post says the same (EN + OR)
 - `llms.txt` + `llms-full.txt` updated; `sitemap.xml` lastmod 2026-12-17 for the changed pages (EN + OR)
 - Not included: mela post retitle for "Ganjam Krushi Mahotsav" (proposal c9b07cd, still awaiting approval)
 
