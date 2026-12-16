@@ -6,6 +6,13 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-17 – Facts page and dealer schema: add Hotfrog and Brownbook listings (EN + OR)
+- Approved by: Venu (17 Dec 2026, "ok go ahead")
+- Backup branch before change: `backup-2026-12-17-before-hotfrog-brownbook-links`
+- Facts page "Listed on" line (EN + OR): added Hotfrog and Brownbook (both claimed by Sabita Traders on 17 Dec 2026)
+- Home page dealer schema `sameAs` (EN + OR): added the Hotfrog and Brownbook profile URLs
+- `llms.txt` + `llms-full.txt` "Also listed on" updated; `sitemap.xml` lastmod 2026-12-17 for home and Facts pages (EN + OR)
+
 ## 2026-12-17 – New post "2WD or 4WD John Deere in Ganjam?", subsidy re-check, PTO HP wording (EN + OR)
 - Approved by: Venu (post 9 Dec; publish + subsidy re-check 17 Dec 2026 "Yes, do both"; PTO HP clarity 17 Dec)
 - Backup branch before change: `backup-2026-12-17-before-2wd-post-subsidy-recheck`
