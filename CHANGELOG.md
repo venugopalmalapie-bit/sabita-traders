@@ -6,6 +6,15 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-17 – New post "2WD or 4WD John Deere in Ganjam?", subsidy re-check, PTO HP wording (EN + OR)
+- Approved by: Venu (post 9 Dec; publish + subsidy re-check 17 Dec 2026 "Yes, do both"; PTO HP clarity 17 Dec)
+- Backup branch before change: `backup-2026-12-17-before-2wd-post-subsidy-recheck`
+- New `john-deere-2wd-or-4wd-ganjam.html` + `or/`: published 17 Dec 2026 (was planned for 15 Dec); linked from `blog.html` + `or/` and the puddling post (EN + OR)
+- Subsidy re-check (facts read 16 Dec): 15 Dec tractor target release marked done (next 1 Jan, 15 Jan 2027); "Facts checked" date 16 Dec 2026 on the subsidy guide, not-eligible post and mela post (EN + OR)
+- PTO HP clarity: subsidy guide FAQ asks about the "John Deere 5050D" (not "a 50 HP tractor"); answer and the table note say the band goes by PTO HP, not engine HP, and HP in brackets is engine HP; the 2WD/4WD post says the same (EN + OR)
+- `llms.txt` + `llms-full.txt` updated; `sitemap.xml` lastmod 2026-12-17 for the changed pages (EN + OR)
+- Not included: mela post retitle for "Ganjam Krushi Mahotsav" (proposal c9b07cd, still awaiting approval)
+
 ## 2026-12-15 – Facts page: listings, location IDs, start date, languages (EN + OR)
 - Approved by: Venu (15 Dec 2026, "Yes, Go Ahead" to changes 1–7)
 - Backup branch before change: `backup-2026-12-15-before-facts-listings`

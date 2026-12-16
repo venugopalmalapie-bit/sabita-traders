@@ -2443,7 +2443,7 @@ Practical, up-to-date guides on Odisha’s tractor subsidy, choosing the right J
 
 ### Latest posts
 
-15 Dec 2026 · By M Krishna Reddy, Managing Director
+17 Dec 2026 · By M Krishna Reddy, Managing Director
 
 #### 2WD or 4WD John Deere in Ganjam? Choose by your year’s work
 
@@ -2588,7 +2588,7 @@ Above 20 up to 40 PTO HP | ₹1,20,000 | 3036EN (35 HP, 4WD), 5036D (36 HP, 2WD)
 
 Above 40 up to 70 PTO HP | ₹1,50,000 | 5050D (50 HP, 2WD & 4WD), 5310 (57 HP, 2WD & 4WD), 5405 (63 HP, 2WD & 4WD), 5075E (76 HP, 4WD)
 
-Subsidy amounts are set by the Government of Odisha and are paid only after DBT approval. Implements such as rotavators and cultivators have their own subsidy under the same programme.
+Subsidy amounts are set by the Government of Odisha and are paid only after DBT approval. HP in brackets is engine HP; the band is set by PTO HP, as listed for each model on the FM-DBT approved list. Implements such as rotavators and cultivators have their own subsidy under the same programme.
 
 ### Who can apply?
 
@@ -2694,9 +2694,9 @@ Q: How much subsidy do I get on a John Deere 5045D?
 
 The 5045D PowerPro (46 HP engine) falls in the 20–40 PTO HP band: ₹1,20,000, subject to eligibility and DBT approval.
 
-Q: How much subsidy do I get on a 50 HP tractor like the 5050D?
+Q: How much subsidy do I get on a John Deere 5050D?
 
-₹1,50,000. Tractors above 40 PTO HP, like the 5050D, get the higher amount, subject to eligibility and DBT approval.
+₹1,50,000. The 5050D (50 HP engine) is above 40 PTO HP, so it gets the higher amount, subject to eligibility and DBT approval. The band goes by PTO HP, not engine HP.
 
 Q: Where do I apply for the Odisha tractor subsidy?
 
@@ -4508,7 +4508,7 @@ TRACTOR GUIDE · 15 DEC 2026
 
 On wet, low paddy land a 4WD keeps pulling in deep mud. On dry upland, rabi pulses and trolley work a 2WD costs less. The Odisha subsidy is the same for both, so choose by where your tractor will work most days.
 
-By M Krishna Reddy, Managing Director, Sabita Traders · Published 15 Dec 2026 · 5 min read
+By M Krishna Reddy, Managing Director, Sabita Traders · Published 17 Dec 2026 · 5 min read
 
 Suggest 2WD or 4WD for my land See them side by side
 
@@ -4520,7 +4520,7 @@ From Sabita Traders, the authorised John Deere dealer for Ganjam, Berhampur:
 
 - Choose 2WD if most of your work is on dry upland, rabi pulses or trolley haulage: it costs less and suits road work.
 
-- Same subsidy: the Odisha subsidy is the same for the 2WD and 4WD of the same model (₹1.2 lakh on the 5105 and 5045D, ₹1.5 lakh on the 5050D), and land size is no barrier: any farmer with a valid Farmer ID, Aadhaar and mobile number can apply.
+- Same subsidy: the Odisha subsidy is the same for the 2WD and 4WD of the same model (₹1.2 lakh on the 5105 and 5045D, ₹1.5 lakh on the 5050D; the amount goes by PTO HP, not engine HP), and land size is no barrier: any farmer with a valid Farmer ID, Aadhaar and mobile number can apply.
 
 - Not sure? Send us your village and your work on WhatsApp; we suggest the drive and send the EMI for both.
 
