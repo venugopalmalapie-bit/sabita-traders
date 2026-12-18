@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-18 – Staff-only customer call map at /calls/ (cloud version)
+- Approved by: Venu (18 Dec 2026, "lets do a proper app on Supabase", address sabitatraders.com/calls)
+- Backup branch before change: `backup-2026-12-18-before-calls-app`
+- New `calls/index.html`: the customer call map, now saving to a Supabase database (project sabita-callmap, Mumbai) instead of the Google Sheet. Staff sign in with email + password; the page itself holds no customer names or numbers – they load only after sign-in, and only for emails on the team list.
+- Hidden from search: `noindex,nofollow`, not in `sitemap.xml` / `llms.txt` / `llms-full.txt`, not linked from any page, so IndexNow never sends it.
+
 ## 2026-12-17 – Film page structured data fix (EN + OR)
 - Approved by: Venu (17 Dec 2026, "ok")
 - Backup branch before change: `backup-2026-12-17-before-film-schema-fix`
