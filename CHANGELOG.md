@@ -6,6 +6,11 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-19 – Call map: shared sign-in, "Who is calling?" list, change password
+- Approved by: Venu (19 Dec 2026, "go ahead, Venu and Kajal and have an option to add additional callers")
+- Backup branch before change: `backup-2026-12-19-before-calls-shared-login`
+- `calls/index.html`: one shared sign-in (1sabitatraders@gmail.com). Each device is asked "Who is calling?" (Kajal, Venu) and remembers the answer; anyone signed in can add a new caller name. Calls are saved under the chosen name. New "Password" button changes the sign-in password. Still noindex, not linked, not in sitemap.
+
 ## 2026-12-18 – Staff-only customer call map at /calls/ (cloud version)
 - Approved by: Venu (18 Dec 2026, "lets do a proper app on Supabase", address sabitatraders.com/calls)
 - Backup branch before change: `backup-2026-12-18-before-calls-app`

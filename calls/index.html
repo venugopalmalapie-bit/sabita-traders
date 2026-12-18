@@ -157,6 +157,7 @@ tr.click{cursor:pointer}tr.click:hover{background:#FAFAF4}
   <label for="caller">Calling as</label>
   <select id="caller" aria-label="Who is calling"></select>
   <button class="hbtn ghost" id="refresh" title="Load the latest calls">Refresh</button>
+  <button class="hbtn ghost" id="pwBtn" style="display:none" title="Change the sign-in password">Password</button>
   <button class="hbtn ghost" id="signout" style="display:none" title="Sign out of this device">Sign out</button>
   <button class="hbtn today" data-go="today" id="todayBtn">Call today</button>
 </div>
@@ -2550,7 +2551,8 @@ function gcall(fn,args){return new Promise(function(res,rej){var r=google.script
 var API=SB?{
   get:function(){return rpc('get_app_data')},
   log:function(e){return rpc('log_call',{entry:e})},
-  loc:function(p,v,b){return rpc('save_location',{p_phone:p,p_village:v||'',p_block:b||''})}
+  loc:function(p,v,b){return rpc('save_location',{p_phone:p,p_village:v||'',p_block:b||''})},
+  addCaller:function(n){return rpc('add_caller',{p_name:n})}
 }:hasGoogle?{
   get:function(){return gcall('getData')},
   log:function(e){return gcall('logCall',[e])},
@@ -3058,27 +3060,56 @@ function showQR(c){
 var modalLock=false;
 function closeModal(){if(modalLock)return;$('#modal').classList.remove('on')}
 $('#modal').addEventListener('click',function(e){if(e.target.id==='mClose'||e.target===$('#modal'))closeModal();
-  var w=e.target.getAttribute('data-who');if(w){$('#caller').value=w;LS.set('sabita_caller',w);modalLock=false;closeModal();render()}});
+  var w=e.target.getAttribute('data-who');if(w){$('#caller').value=w;LS.set('sabita_caller',w);modalLock=false;closeModal();render()}
+  if(e.target.id==='addCaller')addCaller();
+  if(e.target.id==='pwSave')savePw();});
+$('#modal').addEventListener('keydown',function(e){if(e.key!=='Enter')return;if(e.target.id==='newCaller'){e.preventDefault();addCaller()}if(e.target.id==='pw2'){e.preventDefault();savePw()}});
 var toastT;function toast(t){var el=$('#toast');el.textContent=t;el.style.display='block';clearTimeout(toastT);toastT=setTimeout(function(){el.style.display='none'},3200)}
 
 /* ---------- start ---------- */
 function drawBandChips(){$('#bandChips').innerHTML=BANDS.map(function(b){var n=D.customers.filter(function(c){return c.Band===b}).length;return '<button class="chip" data-band="'+b+'" aria-pressed="'+!!ST.bands[b]+'">'+b+' '+n+'</button>'}).join('')}
+function fillCallers(){var sel=$('#caller'),cs_=D.settings.callers;sel.disabled=false;sel.title='';
+  sel.innerHTML=cs_.map(function(c){return '<option>'+esc(c)+'</option>'}).join('')+(API.addCaller?'<option value="__add">+ Add a name…</option>':'')}
+function showWho(first){var cs_=D.settings.callers,cur=caller(),must=first||!cur||cs_.indexOf(cur)<0;
+  $('#modalBox').innerHTML='<h3>Who is calling?</h3><p class="muted">Your name is saved with every call you log. This device will remember it.</p><div class="chips" style="justify-content:center">'+cs_.map(function(c){return '<button class="btn call" data-who="'+esc(c)+'">'+esc(c)+'</button>'}).join('')+'</div>'
+   +(API.addCaller?'<div style="margin-top:14px;border-top:1px solid #ddd;padding-top:12px"><label for="newCaller" style="font-weight:600">Not in the list? Add your name</label><div style="display:flex;gap:8px;margin-top:6px"><input id="newCaller" maxlength="40" autocomplete="name" style="flex:1;font-size:16px;padding:9px;border:1px solid #bbb;border-radius:8px" placeholder="Your name"><button class="btn call" id="addCaller">Add</button></div><div class="err" id="addErr" style="min-height:18px;margin-top:6px"></div></div>':'')
+   +(must?'':'<button class="btn line" id="mClose" style="margin-top:8px">Close</button>');
+  modalLock=must;$('#modal').classList.add('on')}
+function addCaller(){var inp=$('#newCaller'),n=(inp.value||'').trim().replace(/\s+/g,' '),b=$('#addCaller');
+  if(n.length<2){$('#addErr').textContent='Type your name (at least 2 letters).';return}
+  b.disabled=true;$('#addErr').textContent='';
+  API.addCaller(n).then(function(list){D.settings.callers=list;var m=list.filter(function(x){return x.toLowerCase()===n.toLowerCase()})[0]||n;
+    fillCallers();$('#caller').value=m;LS.set('sabita_caller',m);modalLock=false;closeModal();render();toast('Added '+m+'. Calls you save now show your name.')
+  },function(e){b.disabled=false;$('#addErr').textContent=e.message})}
+function showPw(){$('#modalBox').innerHTML='<h3>Change the password</h3><p class="muted">This changes the password for '+esc(D.user||'this sign-in')+'. Everyone who uses it will need the new one on their next sign-in.</p>'
+   +'<label for="pw1" style="font-weight:600">New password (at least 8 characters)</label><input id="pw1" type="password" autocomplete="new-password" style="width:100%;box-sizing:border-box;font-size:16px;padding:9px;border:1px solid #bbb;border-radius:8px;margin:4px 0 10px">'
+   +'<label for="pw2" style="font-weight:600">Type it again</label><input id="pw2" type="password" autocomplete="new-password" style="width:100%;box-sizing:border-box;font-size:16px;padding:9px;border:1px solid #bbb;border-radius:8px;margin-top:4px">'
+   +'<div class="err" id="pwErr" style="min-height:18px;margin:8px 0"></div><div style="display:flex;gap:8px;justify-content:center"><button class="btn call" id="pwSave">Save password</button><button class="btn line" id="mClose">Cancel</button></div>';
+  modalLock=false;$('#modal').classList.add('on');setTimeout(function(){try{$('#pw1').focus()}catch(e){}},30)}
+function savePw(){var a=$('#pw1').value,b=$('#pw2').value,btn=$('#pwSave');
+  if(a.length<8){$('#pwErr').textContent='Use at least 8 characters.';return}
+  if(a!==b){$('#pwErr').textContent='The two passwords are not the same.';return}
+  btn.disabled=true;$('#pwErr').textContent='';
+  SB.auth.updateUser({password:a}).then(function(r){btn.disabled=false;
+    if(r.error){$('#pwErr').textContent=/same|different from the old/i.test(r.error.message)?'That is the current password. Choose a new one.':/weak|short|characters/i.test(r.error.message)?'Choose a longer or harder password.':friendly(r.error);return}
+    closeModal();toast('Password changed.')},function(e){btn.disabled=false;$('#pwErr').textContent=friendly(e)})}
 function setupCaller(){
   var sel=$('#caller'),saved=LS.get('sabita_caller'),cs_=D.settings.callers;
-  if(SB){sel.innerHTML='<option>'+esc(D.me||'')+'</option>';sel.value=D.me||'';sel.disabled=true;sel.title='You are signed in as '+(D.me||'');return}
-  sel.innerHTML=cs_.map(function(c){return '<option>'+esc(c)+'</option>'}).join('');
+  if(SB&&D.me){sel.innerHTML='<option>'+esc(D.me)+'</option>';sel.value=D.me;sel.disabled=true;sel.title='You are signed in as '+D.me;return}
+  fillCallers();
   if(saved&&cs_.indexOf(saved)>=0)sel.value=saved;
-  else{$('#modalBox').innerHTML='<h3>Who is calling?</h3><p class="muted">Your name is saved with every call you log. This device will remember it.</p><div class="chips" style="justify-content:center">'+cs_.map(function(c){return '<button class="btn call" data-who="'+esc(c)+'">'+esc(c)+'</button>'}).join('')+'</div>';modalLock=true;$('#modal').classList.add('on')}
+  else{sel.value='';showWho(true)}
 }
-$('#caller').addEventListener('change',function(e){LS.set('sabita_caller',e.target.value);render()});
+var lastCaller='';$('#caller').addEventListener('focus',function(e){lastCaller=e.target.value});
+$('#caller').addEventListener('change',function(e){if(e.target.value==='__add'){e.target.value=lastCaller||LS.get('sabita_caller')||'';showWho();setTimeout(function(){try{$('#newCaller').focus()}catch(x){}},30);return}LS.set('sabita_caller',e.target.value);lastCaller=e.target.value;render()});
 function load(first){
   $('#errBox').style.display='none';
   return API.get().then(function(d){
-    D.customers=d.customers||[];D.log=d.log||[];D.me=d.me||'';D.settings=d.settings||D.settings;D.today=d.today||new Date().toISOString().slice(0,10);
+    D.customers=d.customers||[];D.log=d.log||[];D.me=d.me||'';D.user=d.user||'';D.settings=d.settings||D.settings;D.today=d.today||new Date().toISOString().slice(0,10);
     if(!D.settings.callers||!D.settings.callers.length)D.settings.callers=['Kajal','Venu'];
     index();$('#loading').style.display='none';
     drawBandChips();
-    if(first){setupCaller();var p=LS.get('sabita_page');go(PAGES.some(function(x){return x[0]===p})?p:'map')}else{drawNav();render();if(ST.card&&byPhone[ST.card]){if($('#fNote'))readForm();drawCard()}else if(ST.card){closeCard()}toast('Updated.')}
+    if(first){setupCaller();var p=LS.get('sabita_page');go(PAGES.some(function(x){return x[0]===p})?p:'map')}else{if(!(SB&&D.me)){var cv=caller();fillCallers();if(D.settings.callers.indexOf(cv)>=0)$('#caller').value=cv}drawNav();render();if(ST.card&&byPhone[ST.card]){if($('#fNote'))readForm();drawCard()}else if(ST.card){closeCard()}toast('Updated.')}
   }).catch(function(e){$('#loading').style.display='none';var b=$('#errBox');b.style.display='block';b.innerHTML=SB?'<h3>Could not load the customers</h3><p>'+esc(e.message)+'</p><p class="muted">Press Refresh to try again. If it keeps failing, press Sign out and sign in again.</p>':'<h3>Could not load the customer sheet</h3><p>'+esc(e.message)+'</p><p class="muted">Check that you are signed in to the Google account that can open the sheet, then press Refresh.</p>'});
 }
 $('#refresh').addEventListener('click',function(){load(false)});
@@ -3095,7 +3126,7 @@ $('#loginForm').addEventListener('submit',function(ev){ev.preventDefault();
     $('#lPass').value='';$('#login').classList.remove('on');$('#loading').style.display='';load(true)
   },function(e){btn.disabled=false;btn.textContent='Sign in';$('#loginErr').textContent=friendly(e)})});
 $('#signout').addEventListener('click',function(){var done=function(){try{localStorage.removeItem('sabita_page')}catch(e){}location.reload()};SB.auth.signOut().then(done,done)});
-if(SB){$('#signout').style.display='';
+if(SB){$('#signout').style.display='';$('#pwBtn').style.display='';$('#pwBtn').addEventListener('click',showPw);
   SB.auth.getSession().then(function(r){if(r.data&&r.data.session)load(true);else showLogin()},function(){showLogin()})}
 else load(true);
 </script>
