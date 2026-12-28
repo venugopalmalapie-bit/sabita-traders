@@ -10,6 +10,7 @@ Or restore a whole backup: repo → branch menu → pick the `backup-...` branch
 - Requested by: Venu (28 Dec 2026, "correct the odia page, its Aska and not Oscar"; "Review it properly, the Odia page")
 - Backup branch before change: `backup-2026-12-28-before-aska-odia-wording`
 - `or/aska-odia-films-john-deere-5050d.html`, plus the matching card on `or/blog.html` and `or/john-deere-dealer-aska.html`: Chrome's auto-translate read "ଆସ୍କାର" (of Aska) as "Oscar", so it now says "ଆସ୍କା (Aska) ର" or "ଆସ୍କା ଅଞ୍ଚଳର"; film names also in English letters; clearer sentence that both films are set in Aska; verb form, sugarcane-hauling wording and repeated heading corrected.
+- Same page: the 22 block names now show Odia + English and are marked "do not translate" (auto-translate was turning Kukudakhandi into "Chicken pieces" and Polasara into "Bridge"); two unclear phrases reworded.
 - The Odia has not yet had a native speaker's check.
 
 ## 2026-12-28 – Aska story-film page (EN + OR); films on Resources, blog and the Aska page
