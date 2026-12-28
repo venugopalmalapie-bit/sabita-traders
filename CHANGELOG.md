@@ -6,6 +6,10 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-28 – Resources page: lighter film pictures (EN + OR) – PROPOSAL, not live until Venu approves
+- `farmer-resources.html` + `or/`: the three film cards (Mati Ra Raja, Pherila Pua, Minara Calendar) use 720 px pictures instead of 960 px. Cards are shown at most about 380 px wide. No text or layout change.
+- New images: `images/*-odia-film-john-deere-*-720.webp` (3 files). The 960 px files stay; other pages use them.
+
 ## 2026-12-28 – Aska story-film page (EN + OR); films on Resources, blog and the Aska page
 - Approved by: Venu (22 Dec 2026, "you have my yes for these": blog, playlist and website video embed; "embed on the resources section", not the home page). Go-live approved 27 Dec 2026 ("yes"). Published after both Aska films showed public on YouTube (28 Dec, 8:30 PM).
 - Backup branch before change: `backup-2026-12-28-before-aska-film-page`
