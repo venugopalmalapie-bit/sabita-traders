@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-29 – New post: John Deere service by the hour meter (EN + OR)
+- Approved by: Venu (28 Dec 2026, "Approve, publish Tue 29 Dec")
+- Backup branch before change: `backup-2026-12-29-before-service-hours-post`
+- New `john-deere-service-hours-schedule-ganjam.html` + `or/john-deere-service-hours-schedule-ganjam.html`: what is due at 10, 50, 100, 250 and 500 hours (5D series, from the John Deere India operator’s manual OMSJ20895, read 19 Dec 2026), 250 vs 500 hours for engine oil, hire-work tip, warranty; schedule table, 5 FAQs + FAQPage, BlogPosting, Breadcrumb; WhatsApp buttons pre-fill model + HMR (code 2912). No prices.
+- Blog cards (EN + OR, static + template + Blog schema), `sitemap.xml` (+2 URLs; blog lastmod 2026-12-29), `llms.txt`, `llms-full.txt`
+
 ## 2026-12-19 – Call map: shared sign-in, "Who is calling?" list, change password
 - Approved by: Venu (19 Dec 2026, "go ahead, Venu and Kajal and have an option to add additional callers")
 - Backup branch before change: `backup-2026-12-19-before-calls-shared-login`
