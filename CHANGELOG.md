@@ -6,6 +6,12 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-28 – Aska films page, Odia wording corrected (OR)
+- Requested by: Venu (28 Dec 2026, "correct the odia page, its Aska and not Oscar"; "Review it properly, the Odia page")
+- Backup branch before change: `backup-2026-12-28-before-aska-odia-wording`
+- `or/aska-odia-films-john-deere-5050d.html`, plus the matching card on `or/blog.html` and `or/john-deere-dealer-aska.html`: Chrome's auto-translate read "ଆସ୍କାର" (of Aska) as "Oscar", so it now says "ଆସ୍କା (Aska) ର" or "ଆସ୍କା ଅଞ୍ଚଳର"; film names also in English letters; clearer sentence that both films are set in Aska; verb form, sugarcane-hauling wording and repeated heading corrected.
+- The Odia has not yet had a native speaker's check.
+
 ## 2026-12-28 – Aska story-film page (EN + OR); films on Resources, blog and the Aska page
 - Approved by: Venu (22 Dec 2026, "you have my yes for these": blog, playlist and website video embed; "embed on the resources section", not the home page). Go-live approved 27 Dec 2026 ("yes"). Published after both Aska films showed public on YouTube (28 Dec, 8:30 PM).
 - Backup branch before change: `backup-2026-12-28-before-aska-film-page`
