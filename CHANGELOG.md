@@ -6,6 +6,18 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2026-12-28 – Aska story-film page (EN + OR); films on Resources, blog and the Aska page
+- Approved by: Venu (22 Dec 2026, "you have my yes for these": blog, playlist and website video embed; "embed on the resources section", not the home page). Go-live approved 27 Dec 2026 ("yes"). Published after both Aska films showed public on YouTube (28 Dec, 8:30 PM).
+- Backup branch before change: `backup-2026-12-28-before-aska-film-page`
+- New `aska-odia-films-john-deere-5050d.html` + `or/`: blog page for the Odia films Pherila Pua and Minara Calendar (John Deere 5050D), author M Krishna Reddy. Click-to-play YouTube players (youtube-nocookie, loads only on tap), BlogPosting + 2 VideoObject + FAQPage schema, WhatsApp test-drive form. No prices, no subsidy amount on the 5050D, doorstep service as "ask us on WhatsApp".
+- `blog.html` + `or/`: new card at the top of Latest posts and a Blog schema entry.
+- `farmer-resources.html` + `or/`: "Watch and learn" grid gets three of our own films (Mati Ra Raja under 5045D; Pherila Pua and Minara Calendar under 5050D), each linking to its film page.
+- `john-deere-dealer-aska.html` + `or/`: new "Aska on film" section above the FAQ.
+- New images: `images/pherila-pua-odia-film-john-deere-5050d*.webp`, `images/minara-calendar-odia-film-john-deere-5050d*.webp`, `images/og/aska-odia-films-john-deere-5050d.jpg` (from the approved YouTube thumbnails).
+- `sitemap.xml` (2 new URLs, lastmod for edited pages), `llms.txt`, `llms-full.txt`.
+- The new Odia text has not yet had a native speaker's check.
+- Wording check before go-live (positive sentences only): one sentence shortened, EN + OR ("The real proof is in your neighbour’s field."). Odia header WhatsApp button now carries the film text.
+
 ## 2026-12-29 – New post: John Deere service by the hour meter (EN + OR)
 - Approved by: Venu (28 Dec 2026, "Approve, publish Tue 29 Dec")
 - Backup branch before change: `backup-2026-12-29-before-service-hours-post`
