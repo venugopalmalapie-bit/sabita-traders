@@ -6,6 +6,17 @@ so any change can be undone. Before each batch a backup branch is pushed (`backu
 How to roll back (GitHub web): open the repo → Commits → pick the commit → "Revert".
 Or restore a whole backup: repo → branch menu → pick the `backup-...` branch → Code → Download ZIP.
 
+## 2027-01-02 – Past dates updated (1 Jan top-up, Ganjam mela window) + Krushi Odisha 2027 news (EN + OR)
+- Approved by: Venu (2 Jan 2027, "go ahead make the changes, Approve for item 3 as well")
+- Backup branch before change: `backup-2027-01-02-before-topup-mela-krushi`
+- Checked on the FM-DBT portal on 2 Jan 2027: no new notice since 17 Dec 2026; Tractor.pdf (31 Oct 2026) and Modality 32566.pdf (25 Nov 2026) unchanged; the mela schedule still shows no dates for Ganjam (Berhampur, Bhanjanagar, Chhatrapur).
+- `odisha-tractor-subsidy-2026-guide.html` + `or/`: 1 Jan top-up marked passed; next (and last listed) top-up 15 Jan 2027, 3 PM – quick answer, table and FAQ (+ FAQ schema); mela line now "three planned, dates not announced yet". "Facts checked" line not changed.
+- `tractor-subsidy-not-eligible-odisha.html` + `or/`: next release 15 Jan 2027 – quick answer, section 2 and FAQ (+ schema).
+- `farm-mechanisation-mela-ganjam-2026.html` + `or/`: quick answer and FAQ say the tentative Nov 2026 – Jan 2027 window; dated update note (2 Jan 2027) that no Ganjam dates are on the portal; top-up 15 Jan; meta/og/schema description without the passed months.
+- `farmer-resources.html` + `or/`: two news items dated 2 Jan 2027 – Krushi Odisha 2027 (7–9 Jan, Janata Maidan, Chandrasekharpur, Bhubaneswar; letter No. 3937, 14 Dec 2026) and next tractor top-up 15 Jan; sources line updated. The "Anubhuti app" jump button, present only in the static copy, is now also in the template (it had been disappearing once the page script ran).
+- `dateModified` 2027-01-02 on the six guide pages; `sitemap.xml` lastmod for the 8 URLs; `llms.txt`, `llms-full.txt` in step.
+- The new Odia text has not yet had a native speaker's check.
+
 ## 2026-12-28 – Aska films page, Odia wording corrected (OR)
 - Requested by: Venu (28 Dec 2026, "correct the odia page, its Aska and not Oscar"; "Review it properly, the Odia page")
 - Backup branch before change: `backup-2026-12-28-before-aska-odia-wording`
